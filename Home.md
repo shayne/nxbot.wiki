@@ -18,3 +18,13 @@ NxBot can be configured to run using environment variables (recommended under Do
     **Format:** `<IP>:<PORT` *e.g. `192.168.1.2:7001`*
     
     Your Nx server's local IP address. The standard port is `7001`.
+
+* `NX_USER` (env) / `nx_user` (yaml)
+    
+    The username of the Nx account. This can be a dedicated account with appropriate access or the account you already use to access Nx.
+
+* `NX_PASS` (env) / `nx_pass` (yaml)
+    
+    The password for the above Nx account.
+
+
