@@ -27,4 +27,14 @@ NxBot can be configured to run using environment variables (recommended under Do
     
     The password for the above Nx account.
 
+* `HTTP_IP_PORT` (env) / `http_ip_port` (yaml)
+
+    **Format:** `<IP>:<PORT` *e.g. `:7001` (omitting IP binds to all network interfaces)*    
+
+    An IP and port combination used for the built-in NxBot web-server used for motion-event actions.
+
+* `TG_TOKEN` (env) / `tg_token` (yaml)
+
+    The token issued by Telegram for access to their HTTP API. You can learn more on how to create a Telegram bot and retrieve the token on the dedicated Wiki page: [Telegram: Creating Your Bot](./Telegram:-Creating-Your-Bot).
+
 
