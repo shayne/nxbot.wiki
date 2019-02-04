@@ -37,13 +37,33 @@ NxBot can be configured to run using environment variables (recommended under Do
 
     The token issued by Telegram for access to their HTTP API. You can learn more on how to create a Telegram bot and retrieve the token on the dedicated Wiki page: [Telegram: Creating Your Bot](./Telegram:-Creating-Your-Bot).
 
-* `TG_USER_WHITELIST` (env) / `tg_user_whitelist` (yaml)
+* `TG_USER_WHITELIST` (env) / `tg_user_whitelist` (yaml) **[highly-suggested]**
 
     **Format:** (env) `<id>,<id>...` *e.g. `123456789,987654321`* <br>
     **Format:** (yaml) `[<id>,<id>...]` *e.g. `[123456789,987654321]`*
 
-    The user ID or multiple user IDs (comma separated when multiple) of the accounts allowed to communicate with the bot. It's fine to only list one user ID, but be sure to use the `[` `]` (square-brackets) when using the yaml config.
+    The user ID, or multiple user IDs (comma separated when multiple), of the accounts allowed to communicate with the bot. It's fine to only list one user ID, but be sure to use the `[` `]` (square-brackets) when using the yaml config.
 
-    To learn how to get your Telegram ID, or the ID of others, visit the dedicated Wiki page: [Telegram: Getting User IDs](./Telegram:-Getting-User-IDs).
+    > It's highly recommended to set a value, as omitting it will leave your bot open to any user that discovers it.
 
+    To learn how to get your user ID, or the ID of others, visit the dedicated Wiki page: [Telegram: Getting User IDs](./Telegram:-Getting-User-IDs).
 
+* `TG_GROUP_WHITELIST` (env) / `tg_group_whitelist` (yaml) **[optional]**
+
+    **Format:** (env) `<id>,<id>...` *e.g. `-123456789,-987654321`* <br>
+    **Format:** (yaml) `[<id>,<id>...]` *e.g. `[-123456789,-987654321]`*
+
+    The group ID, or multiple group IDs (comma separated when multiple), of the groups allowed to communicate with the bot. It's fine to omit this value if you're not using groups. When specifying a value, be sure to use the `[` `]` (square-brackets) when using the yaml config.
+
+    Group IDs tend to be negative (-) numbers. To learn how to get the group's ID, visit the dedicated Wiki page: [Telegram: Getting Group IDs](./Telegram:-Getting-Group-IDs).
+
+* `TG_MOTION_RECIPIENTS` (env) / `tg_group_whitelist` (yaml)
+
+    **Format:** (env) `<id>,<id>...` *e.g. `-123456789,987654321`* <br>
+    **Format:** (yaml) `[<id>,<id>...]` *e.g. `[-123456789,987654321]`*
+
+    The user or group ID, or multiple, of recipients of motion-event actions. It's fine to only list one ID, but be sure to use the `[` `]` (square-brackets) when using the yaml config.
+
+    User IDs tend to be positive numbers, while group IDs are negative (prefixed with -). To learn how to get Telegram user IDs, or group IDs visit the following Wiki pages:
+    * [Telegram: Getting User IDs](./Telegram:-Getting-User-IDs)
+    * [Telegram: Getting Group IDs](./Telegram:-Getting-Group-IDs)
