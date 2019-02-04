@@ -11,6 +11,6 @@ There are a handful of config/environment variables required to run NxBot. Here 
 
 NxBot can be configured to run using environment variables (recommended under Docker deployment), or by writing a `config.yml`, located in the same directory as the `nxbot.exe` (or no .exe for non-Windows) binary.
 
-> [Example: config.yml](../Example:-config.yml)
+> [Example: config.yml](./Example:-config.yml)
 
 * `NX_IP_PORT` (env) / `nx_ip_port` (yaml)
