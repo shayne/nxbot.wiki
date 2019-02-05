@@ -5,6 +5,24 @@
 
 NxBot requires [Nx Witness][nxurl] as well as [Telegram][tgurl]. The following sections will serve to aide in setting up these services to work with NxBot.
 
+## Setting up Telegram
+
+NxBot was written specifically with Telegram in mind, given it's support and feature-set available to bots. The code can be freely modified, however, to work with any other notification / messaging system.
+
+If you're new to Telegram, you can learn more and download the app from [their website][tgurl].
+
+The following guides aide in the NxBot setup process as it related to Telegram:
+
+* [Bot Creation](./Telegram:-Creating-Your-Bot)
+* [Obtaining User IDs](./Telegram:-Getting-User-IDs)
+* [Obtaining Group IDs](./Telegram:-Getting-Group-IDs)
+
+## Nx Witness Motion Event Rule
+
+NxBot sends motion event snapshots for selected cameras, configured within Nx Witness. 
+
+* [Setup NxBot Event Rule](./Nx-Witness:-Event-Rule-Setup)
+
 ## Config Variables
 
 There are a handful of config/environment variables required to run NxBot. Here you'll find the necessary information to obtain the appropriate values to get up and running.
