@@ -22,6 +22,8 @@ The following guide will walk you through setting up Nx Witness to send motion e
 
     ![image](https://user-images.githubusercontent.com/47304512/52290981-310de100-2926-11e9-9495-546b256b0d73.png)
 
+    > NOTE: If you haven't already configured your motion zone/sensitivity, do so via "Motion" tab on this window.
+
     The "Camera ID" is listed at the top of this screen, click the copy icon and paste the camera ID for use later in the guide.
 
     ![image](https://user-images.githubusercontent.com/47304512/52291077-6adee780-2926-11e9-8edb-eba7899fc043.png)
