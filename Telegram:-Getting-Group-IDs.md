@@ -1,5 +1,7 @@
 # Getting Group IDs
 
+When communicating with NxBot via group you'll need to do two things. 1) Add your NxBot Telegram Bot to your group and 2) Get the group's ID to add to the appropriate NxBot configuration variables.
+
 Screenshots in this guide are taken from the Telegram Desktop app, but the process should be the same on the mobile app.
 
 Unfortunately there isn't a straightforward way to obtain group IDs from the Telegram app, but there is a bot that can make it really easy!
